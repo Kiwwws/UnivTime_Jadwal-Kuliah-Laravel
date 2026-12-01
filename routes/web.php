@@ -3,6 +3,8 @@
 use App\Http\Controllers\AuthController;
 use App\Http\Controllers\DashboardController;
 use App\Http\Controllers\MataKuliahController;
+use App\Http\Controllers\JadwalController;
+use App\Http\Controllers\TugasController;
 use Illuminate\Support\Facades\Route;
 
 // --- ROUTE ANGGOTA 1 ---
@@ -22,5 +24,9 @@ Route::middleware('auth')->group(function () {
     Route::get('/dashboard', [DashboardController::class, 'index'])->name('dashboard');
     Route::resource('mata-kuliah', MataKuliahController::class)->except(['show']);
 
-    // --- ROUTE ANGGOTA 2 (Tambahkan route jadwal & tugas di bawah ini) ---
+    // --- ROUTE ANGGOTA 2 ---
+    Route::resource('jadwal', JadwalController::class)->except(['show']);
+    Route::resource('tugas', TugasController::class)
+        ->parameters(['tugas' => 'tugas'])
+        ->except(['show']);
 });
