@@ -36,3 +36,28 @@
    ```bash
    git clone [https://github.com/Kiwwws/UnivTime_Jadwal-Kuliah-Laravel.git](https://github.com/Kiwwws/UnivTime_Jadwal-Kuliah-Laravel.git) univtime
    cd univtime
+   
+---
+
+## Panduan Penggunaan Aplikasi
+Setelah server berjalan dan alamat `http://127.0.0.1:8000` dibuka di browser, ikuti urutan penggunaan berikut:
+
+1. **Registrasi & Login Akun**
+   * Klik menu **Register** untuk membuat akun mahasiswa baru (nama, email, dan password).
+   * Setelah terdaftar, masuk menggunakan halaman **Login** untuk mengakses ruang kerja pribadi.
+2. **Melihat Ringkasan di Dashboard**
+   * Setelah login, pengguna diarahkan ke halaman **Dashboard** yang menampilkan total mata kuliah yang diambil, jumlah jadwal perkuliahan aktif, serta jumlah tugas yang berstatus *Belum Selesai*.
+3. **Mengelola Master Data Mata Kuliah (`/mata-kuliah`)**
+   * Buka menu **Mata Kuliah** terlebih dahulu sebelum membuat jadwal atau tugas.
+   * Klik **Tambah Mata Kuliah**, lalu isi **Kode MK**, **Nama Mata Kuliah**, **Dosen Pengampu**, dan jumlah **SKS**.
+   * Gunakan tombol **Edit** atau **Hapus** pada tabel untuk memperbarui atau menghapus data.
+4. **Mengatur Jadwal Kuliah Mingguan (`/jadwal`)**
+   * Buka menu **Jadwal Kuliah**, lalu klik **Tambah Jadwal**.
+   * Pilih **Mata Kuliah** yang sudah didaftarkan sebelumnya, tentukan **Hari**, **Jam Mulai**, **Jam Selesai**, serta **Ruangan**.
+   * Data jadwal dapat diubah maupun dihapus kapan saja melalui tombol aksi di daftar jadwal.
+5. **Mencatat & Memperbarui Daftar Tugas (`/tugas`)**
+   * Buka menu **Tugas**, lalu klik **Tambah Tugas**.
+   * Pilih **Mata Kuliah** terkait, masukkan **Judul Tugas**, **Deskripsi**, batas waktu (**Deadline**), dan pilih status pengerjaan (`Belum Selesai` atau `Selesai`).
+   * Saat tugas sudah dikerjakan, klik **Edit** dan ubah statusnya menjadi **`Selesai`** agar hitungan tugas aktif di Dashboard otomatis berkurang.
+6. **Keluar dari Aplikasi (Logout)**
+   * Klik tombol **Logout** pada bilah navigasi untuk mengakhiri sesi akun dengan aman.
